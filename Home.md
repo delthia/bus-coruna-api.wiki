@@ -17,3 +17,4 @@ Aquí se encuentra la información asocidada al funcionamiento del proyecto.
 - [Formato de los datos](datos/)
 - [Arquitectura](arquitectura/)
 - [Fuentes de datos](fuentes-de-datos/)
+- [Instalación](instalacion/)
