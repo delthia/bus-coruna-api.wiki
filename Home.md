@@ -13,8 +13,8 @@
 Aquí se encuentra la información asocidada al funcionamiento del proyecto.
 
 ## Índice:
-- [Referencia de la API](api/)
-- [Formato de los datos](datos/)
-- [Arquitectura](arquitectura/)
-- [Fuentes de datos](fuentes-de-datos/)
-- [Instalación](instalacion/)
+- [Referencia de la API](Api/)
+- [Formato de los datos](Datos/)
+- [Arquitectura](Arquitectura/)
+- [Fuentes de datos](Fuentes de datos/)
+- [Instalación](Instalación/)
